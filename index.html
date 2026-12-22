@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phantom Blade Ø — Guia de Platina PS5</title>
+<meta name="description" content="Guia completo de platina de Phantom Blade Zero no PS5: rota em uma run só, os 36 troféus, alertas de perdíveis, chefes, Tales e final verdadeiro.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%23c8a86a' stroke-width='8'/%3E%3Cline x1='24' y1='76' x2='76' y2='24' stroke='%23b3231b' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="kicker">Guia de platina · PlayStation 5 · Uma run só</p>
+      <h1>PHANTOM BLADE <span class="zero">Ø</span></h1>
+      <p class="hero-sub">Os 36 troféus em uma única campanha, com alerta em cada ponto em que um chefe ou uma porta pode fechar uma missão para sempre. Siga a rota, respeite os cortes e não rejogue.</p>
+      <div class="hero-stats" id="heroStats"></div>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="#alertas">Ver alertas de perdíveis</a>
+        <a class="btn btn-ghost" href="#regioes">Começar a rota</a>
+      </div>
+    </div>
+    <figure class="cover">
+      <img src="assets/capa-ps5.webp" alt="Capa do Phantom Blade Zero para PS5: Soul de chapéu de palha segurando a lâmina ensanguentada">
+      <figcaption>Capa oficial PS5 · S-GAME</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Seções do guia">
+  <a href="#dashboard">Dashboard</a>
+  <a href="#alertas" class="tab-alert">Alertas de perdíveis</a>
+  <a href="#regioes">Regiões</a>
+  <a href="#trofeus">Troféus</a>
+  <a href="#chefes">Chefes</a>
+  <a href="#tales">Tales</a>
+  <a href="#colecionaveis">Colecionáveis</a>
+  <a href="#finais">Finais</a>
+</nav>
+
+<div class="toolbar" role="search">
+  <input type="search" id="search" placeholder="Buscar troféu, chefe, missão, região..." aria-label="Buscar no guia">
+  <div class="filters" role="group" aria-label="Filtros">
+    <button data-filter="all" class="active">Tudo</button>
+    <button data-filter="pending">Pendentes</button>
+    <button data-filter="done">Concluídos</button>
+    <button data-filter="missable" class="filter-missable">Só perdíveis</button>
+  </div>
+  <label class="spoiler-toggle"><input type="checkbox" id="spoilerToggle"> Revelar spoilers</label>
+</div>
+
+<main>
+  <section id="dashboard" class="section">
+    <h2><span class="sec-num">01</span> Dashboard</h2>
+    <div class="dash-grid" id="dashGrid"></div>
+    <div class="panel">
+      <h3>Regras da run única</h3>
+      <ul class="rules" id="rulesList"></ul>
+    </div>
+    <div class="panel tools-panel">
+      <h3>Seu progresso</h3>
+      <p>Salvo automaticamente neste navegador. Faça backup em JSON antes de trocar de aparelho ou limpar os dados do navegador.</p>
+      <div class="tool-actions">
+        <button class="btn btn-ghost" id="exportBtn">Exportar backup JSON</button>
+        <label class="btn btn-ghost file-label">Importar backup<input type="file" id="importFile" accept="application/json" hidden></label>
+        <button class="btn btn-ghost" id="printBtn">Imprimir / PDF</button>
+        <button class="btn btn-danger" id="resetBtn">Zerar progresso</button>
+      </div>
+      <div id="historyBox"></div>
+    </div>
+  </section>
+
+  <section id="alertas" class="section">
+    <h2><span class="sec-num">02</span> Alertas de perdíveis</h2>
+    <p class="section-intro">Estes são os cortes da campanha. <strong class="tag-confirmed">Confirmado</strong> é bloqueio comprovado pelos guias; <strong class="tag-preventive">Preventivo</strong> é divergência entre fontes — faça antes por segurança, porque custa minutos e perder custa a run.</p>
+    <div id="alertsList"></div>
+  </section>
+
+  <section id="regioes" class="section">
+    <h2><span class="sec-num">03</span> Guia de regiões</h2>
+    <p class="section-intro">A campanha na ordem, região por região. Marque cada passo ao fazer. Os itens em vermelho são o que precisa estar pronto <em>antes</em> do chefe ou da porta indicada.</p>
+    <div id="regionsList"></div>
+  </section>
+
+  <section id="trofeus" class="section">
+    <h2><span class="sec-num">04</span> Guia de troféus</h2>
+    <p class="section-intro">Os 36 troféus do PS5. As 30 conquistas exclusivas da Steam não entram aqui.</p>
+    <div id="trophiesList"></div>
+  </section>
+
+  <section id="chefes" class="section">
+    <h2><span class="sec-num">05</span> Chefes</h2>
+    <p class="section-intro">Quem você precisa derrotar para a platina — e, nos chefes de corte, o que terminar antes de entrar na arena.</p>
+    <div id="bossesList"></div>
+  </section>
+
+  <section id="tales" class="section">
+    <h2><span class="sec-num">06</span> Missões secundárias (Tales)</h2>
+    <p class="section-intro">Todas as Tales ligadas a troféu ou ao final verdadeiro, com etapas, prazos e pontos de encerramento.</p>
+    <div id="talesList"></div>
+  </section>
+
+  <section id="colecionaveis" class="section">
+    <h2><span class="sec-num">07</span> Colecionáveis e segredos</h2>
+    <p class="section-intro">Só o que conta para a platina. O que pode ficar para a limpeza depois dos créditos está marcado como pós-jogo.</p>
+    <div id="collectiblesList"></div>
+  </section>
+
+  <section id="finais" class="section">
+    <h2><span class="sec-num">08</span> Finais</h2>
+    <p class="section-intro">Spoilers ocultos por padrão. Ative “Revelar spoilers” na barra acima apenas quando quiser ver os requisitos detalhados do encerramento.</p>
+    <div id="endingsList"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Guia de fã, sem vínculo com a S-GAME ou a PlayStation. Phantom Blade Zero e a arte da capa pertencem aos seus respectivos donos.</p>
+  <p id="sourcesLine"></p>
+</footer>
+
+<div id="platinumOverlay" class="overlay" hidden>
+  <div class="overlay-card">
+    <div class="overlay-zero">Ø</div>
+    <h2>Platina garantida</h2>
+    <p>Todos os requisitos marcados. <em>Defy Destiny</em> é seu.</p>
+    <button class="btn btn-red" id="overlayClose">Continuar</button>
+  </div>
+</div>
+
+<script src="assets/capa-data.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/data-trofeus.js"></script>
+<script src="assets/data-extra.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
