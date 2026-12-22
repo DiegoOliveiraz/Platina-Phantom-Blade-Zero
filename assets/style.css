@@ -128,6 +128,7 @@ li.missable-item .txt b{color:#ffc9c3}
 .alert-card.preventive .deadline{background:#26200d;border-color:#5c4f22;color:#f3e3ae}
 .spoiler{filter:blur(7px);user-select:none;transition:filter .3s}
 body.show-spoilers .spoiler{filter:none;user-select:auto}
+.step-num{font-family:var(--serif);color:var(--straw);font-weight:700;margin-right:4px}
 .grade-title{margin:26px 0 14px;color:var(--straw);letter-spacing:.14em;text-transform:uppercase;font-size:1rem}
 .empty-note{color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);padding:20px;text-align:center}
 .hidden-by-filter{display:none!important}

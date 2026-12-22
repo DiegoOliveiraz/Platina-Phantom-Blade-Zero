@@ -107,6 +107,21 @@
         '<p class="deadline"><b>Momento limite:</b> ' + esc(a.deadline) + "<br><b>Troféu em risco:</b> " + esc(a.trophy) + "</p></article>";
     }).join("");
   }
+  function renderSteps() {
+    var n = 0;
+    document.getElementById("stepsList").innerHTML = D.regions.map(function (r) {
+      var items = r.items.map(function (it) {
+        n += 1;
+        var copy = { id: it.id, missable: it.missable, note: it.note,
+          text: '<span class="step-num">' + n + '.</span> ' + it.text };
+        return copy;
+      });
+      return '<article class="card" data-card data-search="' +
+        cardSearch([r.nameEn, r.namePt].concat(r.items.map(function (x) { return x.text; }))) + '">' +
+        '<div class="card-head"><div><h3>' + esc(r.nameEn) + '</h3><div class="sub">' + esc(r.namePt) +
+        "</div></div></div>" + checklist(items) + "</article>";
+    }).join("");
+  }
   function renderRegions() {
     document.getElementById("regionsList").innerHTML = D.regions.map(function (r, i) {
       var done = r.items.filter(function (it) { return state.checked[it.id]; }).length;
@@ -140,9 +155,9 @@
     document.getElementById("bossesList").innerHTML = D.bosses.map(function (b) {
       return '<article class="card' + (b.missable ? " alert-card" + (b.missable === "preventivo" ? " preventive" : "") : "") +
         '" data-card data-missable="' + (b.missable ? 1 : 0) + '" data-search="' +
-        cardSearch([b.name, b.region, b.trophy, b.before]) + '">' +
+        cardSearch([b.name, b.namePt || "", b.region, b.trophy, b.before]) + '">' +
         '<div class="card-head"><div><h3 class="' + (b.spoiler ? "spoiler" : "") + '">' + esc(b.name) +
-        '</h3><div class="sub">' + esc(b.region) + " · " + esc(b.kind) + "</div></div>" +
+        '</h3><div class="sub">' + (b.namePt ? esc(b.namePt) + " · " : "") + esc(b.region) + " · " + esc(b.kind) + "</div></div>" +
         (b.missable ? badgeMissable(b.missable) : "") + "</div>" +
         '<div class="meta-grid"><div><b>Troféu:</b> ' + esc(b.trophy) + "</div></div>" +
         "<p><b>Antes de derrotar:</b> " + esc(b.before) + "</p></article>";
@@ -191,7 +206,7 @@
     }).join("");
   }
   function renderAll() {
-    renderHero(); renderDashboard(); renderAlerts(); renderRegions();
+    renderHero(); renderDashboard(); renderAlerts(); renderSteps(); renderRegions();
     renderTrophies(); renderBosses(); renderTales(); renderCollectibles(); renderEndings();
     document.getElementById("sourcesLine").textContent = D.meta.sources;
     applyFilters();
