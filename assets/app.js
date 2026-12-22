@@ -177,7 +177,7 @@
       "Bloodline Awakening fecha dentro da mansão, antes do sino The Last Chance. " +
       "Nomes em PT-BR das quests roxas: pendente de verificação no jogo.</p>" +
       '<ul class="rules">' + D.purpleQuests.map(function (q) {
-        return "<li><b>" + esc(q.name) + "</b> — " + esc(q.where) + ". " + esc(q.note) + "</li>";
+        return "<li><b>" + esc(q.name) + "</b> (" + esc(q.namePt || "") + ") — " + esc(q.where) + ". " + esc(q.note) + "</li>";
       }).join("") + "</ul></div>";
     document.getElementById("talesList").innerHTML = html;
   }
@@ -193,14 +193,14 @@
         "<p><b>Requisito:</b> " + esc(c.req) + "</p><p>" + esc(c.note) + "</p>" +
         checklist([{ id: c.id, text: "<b>Marcar como concluído</b>" }]) + "</article>";
     }).join("") +
-      '<div class="panel"><h3>Fora da platina do PS5</h3><p>Sha-Chi Ambers e Blackstones são conquistas ' +
+      '<div class="panel"><h3>Fora da platina do PS5</h3><p>Sha-Chi Ambers (Âmbares de Sha-Chi) e Blackstones (Pedras Negras) são conquistas ' +
       "<b>só da Steam</b>. Eles ajudam no upgrade do personagem, mas não entram neste checklist nem no cálculo de 100%.</p></div>";
   }
   function renderEndings() {
     document.getElementById("endingsList").innerHTML = D.endings.map(function (e) {
-      return '<article class="card" data-card data-search="' + cardSearch([e.name, e.trophy]) + '">' +
+      return '<article class="card" data-card data-search="' + cardSearch([e.name, e.namePt || '', e.trophy]) + '">' +
         '<div class="card-head"><div><h3 class="spoiler">' + esc(e.name) + '</h3><div class="sub spoiler">' +
-        esc(e.trophy) + "</div></div></div>" +
+        esc((e.namePt ? e.namePt + ' · ' : '') + e.trophy) + "</div></div></div>" +
         '<p class="spoiler"><b>Requisitos:</b> ' + esc(e.req) + "</p>" +
         '<p class="spoiler"><b>Quando é seguro avançar:</b> ' + esc(e.safe) + "</p></article>";
     }).join("");
