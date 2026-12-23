@@ -107,6 +107,10 @@
         '<p class="deadline"><b>Momento limite:</b> ' + esc(a.deadline) + "<br><b>Troféu em risco:</b> " + esc(a.trophy) + "</p></article>";
     }).join("");
   }
+  function safeBanner(r) {
+    if (!r.safe) return "";
+    return '<div class="safe-banner"><b>Até onde pode ir sem perder quest:</b> ' + esc(r.safe) + "</div>";
+  }
   function renderSteps() {
     var n = 0;
     document.getElementById("stepsList").innerHTML = D.regions.map(function (r) {
@@ -119,7 +123,7 @@
       return '<article class="card" data-card data-search="' +
         cardSearch([r.nameEn, r.namePt].concat(r.items.map(function (x) { return x.text; }))) + '">' +
         '<div class="card-head"><div><h3>' + esc(r.nameEn) + '</h3><div class="sub">' + esc(r.namePt) +
-        "</div></div></div>" + checklist(items) + "</article>";
+        "</div></div></div>" + safeBanner(r) + checklist(items) + "</article>";
     }).join("");
   }
   function renderRegions() {
@@ -129,7 +133,7 @@
         cardSearch([r.nameEn, r.namePt, r.summary].concat(r.items.map(function (x) { return x.text; }))) + '">' +
         '<div class="card-head"><div><h3>' + (i + 1) + ". " + esc(r.nameEn) + '</h3><div class="sub">' + esc(r.namePt) +
         '</div></div><div class="region-progress" data-region-progress="' + r.id + '">' + done + "/" + r.items.length + "</div></div>" +
-        "<p>" + esc(r.summary) + "</p>" + checklist(r.items) + "</article>";
+        "<p>" + esc(r.summary) + "</p>" + safeBanner(r) + checklist(r.items) + "</article>";
     }).join("");
   }
   function renderTrophies() {

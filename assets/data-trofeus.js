@@ -46,7 +46,7 @@ window.PBZ_DATA.trophies = [
   tips:"Sem bloqueio confirmado; faça uma por região. Morrer retoma da onda em que caiu."},
  {id:"t-collector",nameEn:"Collector's Notes",namePt:"Anotações de Colecionador",grade:"prata",cat:"Coletável/upgrade",missable:"nao",
   req:"Coletar 30 acessórios.",where:"Chefões, baús e Tales pelo mundo todo (existem 60+).",
-  tips:"Margem grande: não exige rota. Pendente de verificação: um guia lista Unsung Legend no lugar — confira na sua lista do PS5."},
+  tips:"Margem grande: não exige rota. Confirmado na lista da PSN: é Collector's Notes mesmo; Unsung Legend não está nos 36 do PS5."},
  {id:"t-journey",nameEn:"The Heart's Journey",namePt:"A Jornada do Coração",grade:"bronze",cat:"História",missable:"nao",
   req:"Escapar dos perseguidores na Estrada Principal.",where:"Prólogo.",tips:"Impossível perder."},
  {id:"t-axe",nameEn:"The Axe's Grudge",namePt:"Rancor do Machado",grade:"bronze",cat:"Chefe",missable:"nao",

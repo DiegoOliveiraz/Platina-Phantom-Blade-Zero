@@ -56,7 +56,7 @@ alerts: [
   {id:"alerta-mirage", type:"confirmado", title:"Porta da Green Serpent House (Casa da Serpente Verde): só cruze com as 10 quests roxas fechadas",
    region:"Pangzhen → Mirage Estate · Mansão Onírica",
    lose:"Secrets at the Heart of the Lake trava, e com ela o troféu dela e o final verdadeiro.",
-   before:"As 10 Tales roxas pré-Mirage concluídas (incluindo Secrets at the Heart of the Lake (Segredos no Coração do Lago)) e os Long Pillar (Pilar Long)s (Pilares Long) 1 a 4 vencidos. O jogo avisa se faltar algo — trate o aviso como parada obrigatória, volte e feche. Save manual antes de cruzar.",
+   before:"As 10 Tales roxas pré-Mirage concluídas (incluindo Secrets at the Heart of the Lake (Segredos no Coração do Lago)) e os Long Pillars (Pilares Long) 1 a 4 vencidos. O jogo avisa se faltar algo — trate o aviso como parada obrigatória, volte e feche. Save manual antes de cruzar.",
    deadline:"Cruzar a porta da Green Serpent House para a Mirage Estate.",
    trophy:"Forbidden Arts Beneath the Lake (Prata) + With Heart and Blood (Ouro)"},
   {id:"alerta-sachet", type:"preventivo", title:"Na Opera House, pegue o baú do tesouro na primeira visita",
@@ -80,13 +80,13 @@ alerts: [
 ],
 
 regions: [
- {id:"prologo", nameEn:"Prologue — Main Road", namePt:"Prólogo · Estrada Principal",
+ {id:"prologo", nameEn:"Prologue — Main Road", namePt:"Prólogo · Estrada Principal", safe:"Pode avançar sem medo: nada se perde no prólogo. Só crie o hábito do save manual.",
   summary:"Abertura da campanha. Nada para perder aqui.",
   items:[
    {id:"r0-prologo", text:"<b>Escape dos perseguidores na Estrada Principal</b>", note:"Troféu The Heart's Journey sobe sozinho."},
    {id:"r0-save", text:"Crie o hábito: <b>save manual</b> no início e no fim de cada região", note:"20 slots manuais + 3 automáticos rotativos."}
   ]},
- {id:"vale", nameEn:"Weeping Creek Valley", namePt:"Vale do Córrego dos Prantos",
+ {id:"vale", nameEn:"Weeping Creek Valley", namePt:"Vale do Córrego dos Prantos", safe:"Pode explorar o vale inteiro sem pressa, pegar as ervas e matar a Hua. Pare antes de sair do vale: entregue a 1ª Pedra Primordial e o Lírio Carnal. As ervas você entrega na floresta, mas antes de matar o Jing Ye.",
   summary:"Primeiros prazos do jogo. Não saia daqui com pendência da Yu'er ou do Selo Mental.",
   items:[
    {id:"r1-pengmeng", text:"Derrote <b>Axemaster Peng Meng</b> (Peng Meng, o Mestre do Machado) (obrigatório, meio do vale)", note:"The Axe's Grudge. Libera Apprentice Healer (Curandeira Aprendiz) com a Yu'er no Outpost (Entreposto)."},
@@ -99,7 +99,7 @@ regions: [
    {id:"r1-pilar1", text:"Vença o <b>Long Pillar (Pilar Long) 1</b> do vale (caverna no Long Pillar (Pilar Long) Overlook)", note:"Bloodline Awakening (Despertar da Linhagem). Tocar o primeiro pilar abre a Tale."},
    {id:"r1-hunt", text:"Derrote <b>The Hunt</b> (O Carrasco, Caçador da Ordem) (obrigatório, fim do vale) e só então avance", note:"Confira o diário antes de sair: nada em vermelho."}
   ]},
- {id:"floresta", nameEn:"Crimson Forest", namePt:"Floresta Carmesim",
+ {id:"floresta", nameEn:"Crimson Forest", namePt:"Floresta Carmesim", safe:"Pode jogar a floresta toda. Dois chefes são o limite: não mate o Jing Ye sem entregar as ervas, e não mate a Bai Chilian sem fechar a Misericórdia da Cura, aceitar a missão da Lanlan e entregar o lírio. Solte o Zhang da gaiola assim que passar por ela.",
   summary:"Dois chefes de corte: Jing Ye e Bai Chilian. A região que mais mata platina de quem corre.",
   items:[
    {id:"r2-qianxiao", text:"Derrote <b>Hua Qianxiao</b> (a Lâmina Lunática) (obrigatório, início da floresta)", note:"A Thousand Cups Drained."},
@@ -115,42 +115,42 @@ regions: [
    {id:"r2-save-bai", text:"<b>Save manual</b> e confira o diário antes da arena de Bai Chilian", missable:"confirmado"},
    {id:"r2-bai", text:"Derrote <b>Bai Chilian</b> (Senhora das Serpes Gêmeas) (obrigatória, fim da floresta)", note:"The Shattered Mirror."}
   ]},
- {id:"vila", nameEn:"Village of Lu", namePt:"Vilarejo de Lu",
+ {id:"vila", nameEn:"Village of Lu", namePt:"Vilarejo de Lu", safe:"Pode explorar a vila inteira e matar a Mu Xiaokui sem perder quest de troféu. O perigo é um só: atravessar o túnel para Pangzhen sem voltar antes ao Velho Gen e ao Jovem Mestre Lan. Abrir a porta pode; atravessar, só depois de falar com os dois.",
   summary:"Gen e Lan têm prazo na porta de Pangzhen. As flores de vagalume abrem a Tale mais importante do final verdadeiro.",
   items:[
    {id:"r3-gen", text:"Aceite <b>The Journey Home (Regresso a Casa)</b> com o <b>Old Man Gen (Velho Gen)</b>", missable:"confirmado"},
    {id:"r3-lan", text:"Aceite <b>Young Master Lan (Jovem Mestre Lan)</b> com o <b>Young Master Lan (Jovem Mestre Lan)</b>", missable:"confirmado"},
    {id:"r3-tunel", text:"Limpe o <b>túnel do contrabandista</b> e abra a porta para Pangzhen — <b>sem atravessar</b>", missable:"confirmado"},
    {id:"r3-reportar", text:"<b>Volte e fale com Gen e com Lan</b> ainda na Village of Lu (Vilarejo de Lu)", missable:"confirmado", note:"Atravessar sem reportar perde Together Till the End (Para Sempre Juntos) e A Wanderer's Honor (A Honra de um Andarilho)."},
-   {id:"r3-flores", text:"Colete as <b>6 Firefly's Memory Flower (Flor da Memória de Vagalume)s (Flores da Memória de Vagalume)</b> da vila", note:"A primeira, logo após Zhuo Bi, já abre Secrets at the Heart of the Lake (Segredos no Coração do Lago)."},
+   {id:"r3-flores", text:"Colete as <b>6 Firefly's Memory Flowers (Flores da Memória de Vagalume)</b> da vila", note:"A primeira, logo após Zhuo Bi, já abre Secrets at the Heart of the Lake (Segredos no Coração do Lago)."},
    {id:"r3-dusk", text:"Com as 6 flores, passe atrás do Temple of Blue Fireflies e enfrente <b>Dusk, the Puppeteer</b> (Crepúsculo, o Marionetista)", note:"Entrega a Puppeteer's Bell e parte do Illusory Pipa (Pipa Ilusório)."},
-   {id:"r3-yuzan", text:"Derrote <b>Yuzan</b> (Marionete Musicista Nº 3) (obrigatório) — 1ª das Four Great Puppet (Grande Marionete)s (Grandes Marionetes)"},
+   {id:"r3-yuzan", text:"Derrote <b>Yuzan</b> (Marionete Musicista Nº 3) (obrigatório) — 1ª das Four Great Puppets (Grandes Marionetes)"},
    {id:"r3-tesouros", text:"Pegue os <b>tesouros do Zhang da vila</b> e entregue no esconderijo local", note:"Lost and Found (Achados e Perdidos), por região."},
    {id:"r3-muxiaokui", text:"Derrote <b>Mu Xiaokui</b> (a Jovem Donzela da Ordem) (obrigatória, fim da região)", note:"Will We Meet Again?. Para o PS5, nada obrigatório antes dela."}
   ]},
- {id:"pangzhen", nameEn:"Pangzhen", namePt:"Pangzhen",
+ {id:"pangzhen", nameEn:"Pangzhen", namePt:"Pangzhen", safe:"Pode explorar Pangzhen à vontade e fechar as missões do Gen, do Lan e da Yu'er. Não cruze a porta da Casa da Serpente Verde ainda: ela é a entrada da Mansão Onírica e fecha as quests roxas.",
   summary:"Cidade onde as Tales das três primeiras regiões se fecham. Resolva os fechos antes de explorar.",
   items:[
    {id:"r4-flame", text:"Derrote <b>Flame, the Lion Dance Grandmaster</b> (Chama, o Grão-Mestre da Dança do Leão) (obrigatório)", note:"The Lion's Spirit Lives On. A Flaming Mane queima espinheiros."},
    {id:"r4-gen-fechar", text:"Feche <b>The Journey Home (Regresso a Casa)</b>: casa do Gen queimando espinheiros, examine o corpo e volte ao Gen na vila", note:"Together Till the End (Para Sempre Juntos) sobe na conversa."},
    {id:"r4-lan-fechar", text:"Feche <b>Young Master Lan (Jovem Mestre Lan)</b>: cena da Lan Manor Key, descanse num sino, volte, vença os inimigos e entre na mansão", note:"A Wanderer's Honor (A Honra de um Andarilho) após a cena."},
    {id:"r4-changhong", text:"Derrote <b>Chang Hong</b> (a Lança do Trovão) e entre na casa da Yu'er logo à frente — fale com o velho", note:"Fecha The Healer's Legacy (Legado da Curandeira) se os prazos anteriores foram cumpridos."},
-   {id:"r4-myst", text:"Fale com <b>Myst</b> na taverna: libera <b>Soul Temper (Têmpera Anímica)ing (Têmpera Anímica)</b> e o barco para Meigu Lake (Lago Meigu)", note:"A Tale do barco é roxa, do final verdadeiro."},
-   {id:"r4-wardens", text:"Derrote <b>Cavalrybane</b> (Parte-rédeas) e <b>Soulclaimer</b> (Rouba-almas) (Shadow Warden (Guardião das Sombras)s (Guardiões das Sombras) da cidade)", note:"2 de 3 de Three Wardens Fall."},
+   {id:"r4-myst", text:"Fale com <b>Myst</b> na taverna: libera <b>Soul Tempering (Têmpera Anímica)</b> e o barco para Meigu Lake (Lago Meigu)", note:"A Tale do barco é roxa, do final verdadeiro."},
+   {id:"r4-wardens", text:"Derrote <b>Cavalrybane</b> (Parte-rédeas) e <b>Soulclaimer</b> (Rouba-almas) (Shadow Wardens — Guardiões das Sombras da cidade)", note:"2 de 3 de Three Wardens Fall."},
    {id:"r4-banyan", text:"Faça a <b>árvore Banyan de Pangzhen</b> (Lion Dance Hall)"},
    {id:"r4-tesouros", text:"Pegue e entregue os <b>tesouros do Zhang de Pangzhen</b>"},
    {id:"r4-serpentes", text:"Junte os itens das <b>Serpent Houses</b> (White, Black e Red) — mas <b>não cruze a Green Serpent House (Casa da Serpente Verde) ainda</b>", missable:"confirmado", note:"A porta verde é a entrada da Mirage Estate (Mansão Onírica), o grande ponto de não retorno das quests roxas."}
   ]},
- {id:"acampamento", nameEn:"Mandate Encampment", namePt:"Acampamento da Irmandade",
+ {id:"acampamento", nameEn:"Mandate Encampment", namePt:"Acampamento da Irmandade", safe:"Pode entrar quando tiver a chave e explorar tudo. Único cuidado: depois de derrotar a Wu Lengshuang, examine o corpo entre as flores antes de ir para a Yubi.",
   summary:"Região opcional para a história, obrigatória para a platina. Fecha Baishan e entrega parte do pipa.",
   items:[
    {id:"r5-wu", text:"Derrote <b>Wu Lengshuang, The Soft Sword</b> (a Espada Flexível) depois do sino The Confinement"},
    {id:"r5-corpo", text:"<b>Examine o corpo entre as flores</b> logo depois dela", missable:"confirmado", note:"Sem isso, The Last of Baishan (A Última de Baishan) falha ao derrotar Yubi."},
    {id:"r5-chefe-discipulo", text:"Derrote o <b>Chief Disciple of the Seven-Stars</b> (Chefe Discípulo da Formação das Sete Estrelas) (opcional, perto do Three Towers Bell)", note:"Sword Against the Seven-Stars."},
    {id:"r5-banyan", text:"Faça a <b>árvore Banyan do acampamento</b> (Sunset Path)"},
-   {id:"r5-yubi", text:"Derrote <b>Yubi</b> (Marionete Espadachim Nº 21) no Training Grounds (fim da região)", note:"Fecha The Last of Baishan (A Última de Baishan) e é a 2ª das Four Great Puppet (Grande Marionete)s (Grandes Marionetes)."}
+   {id:"r5-yubi", text:"Derrote <b>Yubi</b> (Marionete Espadachim Nº 21) no Training Grounds (fim da região)", note:"Fecha The Last of Baishan (A Última de Baishan) e é a 2ª das Four Great Puppets (Grandes Marionetes)."}
   ]},
- {id:"lago", nameEn:"Meigu Lake", namePt:"Lago Meigu",
+ {id:"lago", nameEn:"Meigu Lake", namePt:"Lago Meigu", safe:"Pode explorar o lago inteiro, matar os chefes dos píeres e fazer as ruínas. O prazo aqui não é chefe: é a porta da Mansão Onírica. Feche Segredos no Coração do Lago e os Pilares 3 e 4 antes de cruzar aquela porta.",
   summary:"Chefes do lago, a 2ª Primal Stone e o fecho de Secrets at the Heart of the Lake.",
   items:[
    {id:"r6-barco", text:"Pegue o <b>barco com Myst</b> nas docas de Pangzhen (Sha-Chi Powered Boat (Barco movido a Sha-Chi))", note:"Tale roxa do final verdadeiro."},
@@ -158,13 +158,13 @@ regions: [
    {id:"r6-mestres-lago", text:"Derrote <b>You Loong</b> (Líder da Tripulação da Água Negra), <b>Yan Qiansui</b> (a Madame da Cítara) e o <b>One-Eyed Archer</b> (Arqueiro de Um Olho) nos píeres do lago", note:"Master of the Misty Waters. A luta com You Loong em Pangzhen não conta."},
    {id:"r6-zhuyuan", text:"Derrote <b>Zhu Yuan</b> na base da Sha-Chi Tower (Torre Sha-Chi) do lago", note:"Metade de The Two Blade Masters."},
    {id:"r6-pedra2", text:"Suba a torre do lago e entregue a <b>2ª Primal Stone (Pedra Primordial)</b> ao Shadow Warden (Guardião das Sombras)", note:"Acesso a pé pelo norte de Pangzhen, pelas docas, sem pegar o barco."},
-   {id:"r6-pilares", text:"Vença os <b>Long Pillar (Pilar Long)s (Pilares Long) 3 e 4</b> (Meigu Lake (Lago Meigu) East e Phantom Illusionist Ruins (Ruínas do Ilusionista Fantasma))"},
-   {id:"r6-secrets", text:"<b>Feche Secrets at the Heart of the Lake (Segredos no Coração do Lago)</b>: 4 máscaras de acólito, 2 Crystal Puppet Eye (Olho de Cristal da Marionete)s, pipa consertada e conversa final com Inanis", missable:"confirmado", note:"Prazo: antes de entrar na Mirage Estate (Mansão Onírica). Não pule o diálogo final."},
+   {id:"r6-pilares", text:"Vença os <b>Long Pillars (Pilares Long) 3 e 4</b> (Meigu Lake (Lago Meigu) East e Phantom Illusionist Ruins (Ruínas do Ilusionista Fantasma))"},
+   {id:"r6-secrets", text:"<b>Feche Secrets at the Heart of the Lake (Segredos no Coração do Lago)</b>: 4 máscaras de acólito, 2 Crystal Puppet Eyes (Olhos de Cristal da Marionete), pipa consertada e conversa final com Inanis", missable:"confirmado", note:"Prazo: antes de entrar na Mirage Estate (Mansão Onírica). Não pule o diálogo final."},
    {id:"r6-blizzard", text:"Derrote o <b>Blizzard Blademaster</b> (Mestre da Lâmina da Nevasca) nas Phantom Illusionist Ruins (Ruínas do Ilusionista Fantasma)", note:"The White Shadow."},
    {id:"r6-banyan", text:"Faça a <b>árvore Banyan do lago</b> (Lake Banyan Dock)"},
    {id:"r6-tesouros", text:"Pegue e entregue os <b>tesouros do Zhang do lago</b>"}
   ]},
- {id:"montanha", nameEn:"Mountain of Imprisonment", namePt:"Montanha do Cárcere",
+ {id:"montanha", nameEn:"Mountain of Imprisonment", namePt:"Montanha do Cárcere", safe:"Pode explorar a montanha toda e matar o Huangxing. Feche as quests roxas daqui antes da porta da Mansão Onírica, que é o único corte.",
   summary:"Abre com o Illusory Pipa restaurado. Fecha as quests roxas da montanha antes da mansão.",
   items:[
    {id:"r7-bifeng", text:"Derrote o <b>Commander Bi Feng</b> (Comandante Bi Feng) (meio da região)", note:"Fecha The Two Blade Masters."},
@@ -172,24 +172,24 @@ regions: [
    {id:"r7-roxas", text:"Feche <b>Pillars of Kunlun (Pilares de Kunlun)</b> e <b>Whence the Weeping (De Onde Vem o Pranto)</b> aqui", missable:"confirmado", note:"Quests roxas: prazo é a porta da Mirage Estate (Mansão Onírica)."},
    {id:"r7-banyan", text:"Faça a <b>árvore Banyan da montanha</b> (Shrine Outer Gate)", note:"Com as 5, fecha Even Trees Know Sorrow (Até as Árvores Conhecem a Tristeza)."}
   ]},
- {id:"mansao", nameEn:"Mirage Estate", namePt:"Mansão Onírica",
+ {id:"mansao", nameEn:"Mirage Estate", namePt:"Mansão Onírica", safe:"Esta é a porta do ponto sem volta: só cruze com as 10 quests roxas fechadas e os Pilares 1 a 4 vencidos, com save manual antes. Dentro, pegue o baú da Opera House na primeira visita e vença o 5º Pilar antes de sair.",
   summary:"Área dentro de Pangzhen, pela Green Serpent House. Só cruze a porta com a cadeia roxa fechada.",
   items:[
-   {id:"r8-porta", text:"<b>Save manual</b> e confira: 10 quests roxas fechadas + Long Pillar (Pilar Long)s (Pilares Long) 1 a 4 — só então cruze a porta", missable:"confirmado"},
+   {id:"r8-porta", text:"<b>Save manual</b> e confira: 10 quests roxas fechadas + Long Pillars (Pilares Long) 1 a 4 — só então cruze a porta", missable:"confirmado"},
    {id:"r8-sachet", text:"Na <b>Opera House</b>, pegue o baú do tesouro na primeira visita", missable:"preventivo", note:"Relato de que o baú fecha depois da cena da ópera."},
-   {id:"r8-yuding", text:"Derrote <b>Yuding</b> (Marionete Lâmina Crescente Nº 12) (obrigatório, meio da mansão) — 3ª das Four Great Puppet (Grande Marionete)s (Grandes Marionetes)"},
+   {id:"r8-yuding", text:"Derrote <b>Yuding</b> (Marionete Lâmina Crescente Nº 12) (obrigatório, meio da mansão) — 3ª das Four Great Puppets (Grandes Marionetes)"},
    {id:"r8-pilar5", text:"Vença o <b>5º Long Pillar (Pilar Long)</b> dentro da mansão (perto do Willow Pavilion)", missable:"confirmado", note:"Fecha Bloodline Awakening (Despertar da Linhagem) e o troféu Phantom and Blade (Fantasma e Lâmina)."},
    {id:"r8-tesouros", text:"Pegue os <b>últimos tesouros do Zhang</b> e entregue antes de The Last Chance (A Última Chance)", missable:"preventivo", note:"Guias divergem se dá para voltar à mansão no pós-jogo."},
    {id:"r8-leidang", text:"Derrote <b>Lei Dang</b> (o Canhão do Tigre) (obrigatório, fim da mansão)", note:"All Return to Dust. Depois dele, a floresta nevada abre."}
   ]},
- {id:"neve", nameEn:"Crimson Forest (nevada) — retorno", namePt:"Floresta Carmesim nevada",
+ {id:"neve", nameEn:"Crimson Forest (nevada) — retorno", namePt:"Floresta Carmesim nevada", safe:"Sem prazo novo aqui: é área de limpeza. Pode fazer no seu ritmo, antes do sino final.",
   summary:"O sudeste da floresta congela após a mansão e abre o caminho dos dois fechos que faltam.",
   items:[
    {id:"r9-yucong", text:"Derrote <b>Yucong</b> (Marionete Distorcida Nº 34) no lago congelado (Tale Triple Threat)", note:"4ª marionete: fecha The Four Freed."},
    {id:"r9-pedra3", text:"Entregue a <b>última Primal Stone (Pedra Primordial)</b> na torre Sha-Chi do trecho nevado", note:"Fecha Spectral Blade (Lâmina Espectral)."},
    {id:"r9-scavenger", text:"Derrote o <b>Puppet Scavenger</b> (Coletor de Marionetes) na Crimson Manor (vale, luta de fim de jogo)", note:"Nothing Goes to Waste. Abre com a Puppet's Tongue (Língua da Marionete) da cadeia roxa."}
   ]},
- {id:"soulrend", nameEn:"Mount Soulrend", namePt:"Montanha da Alma Dilacerada",
+ {id:"soulrend", nameEn:"Mount Soulrend", namePt:"Montanha da Alma Dilacerada", safe:"Pode subir a montanha e matar a Serra e o Esmagador. Pare no sino A Última Chance: só passe depois da conferência final e da fala da Inanis dizendo que você está completamente pronto, com save em slot separado.",
   summary:"Reta final. O sino The Last Chance é o último portão — depois dele, só o final.",
   items:[
    {id:"r10-serra", text:"Derrote <b>The Saw and the Crusher</b> (a Serra e o Esmagador) (obrigatório, meio da região)", note:"Saw It Through."},
